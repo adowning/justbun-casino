@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "files": [
+    "packages/api/src/gen/hono/index.ts",
+    "packages/api/src/gen/hono/users.ts",
+    "packages/api/src/gen/services/types/users.ts",
+    "packages/api/src/gen/services/userService.ts",
+    "packages/shared/src/gen/arktype/index.ts",
+    "packages/shared/src/gen/arktype/users.arktype.ts"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "postgres": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "set -a; [ -f .env ] && . ./.env; exec bunx -y @modelcontextprotocol/server-postgres \"$DATABASE_URL\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@justbun/client",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@cashflow/sdk": "workspace:*",
+    "@justbun/shared": "workspace:*",
+    "vue": "3.6.0-rc.21"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.9",
+    "typescript": "5.9.2",
+    "vite": "8.4.5",
+    "vue-tsc": "^3.3.11"
+  }
+}

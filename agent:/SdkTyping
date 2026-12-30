@@ -1,0 +1,1 @@
+Will createSdk<TContract>().createWebSocketAdapter() return CashflowSocketAdapter<ReturnType<TContract['toEventMap']>> (so adapter.on('user:updated', user => user.username) infers generated PublicUser)? App.vue relies on that inference.

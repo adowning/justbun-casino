@@ -1,0 +1,28 @@
+{
+  "name": "@cashflow/sdk",
+  "version": "0.0.1",
+  "description": "Vue 3 Vapor SDK over realtime with SDK-owned authentication",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server/index.ts",
+    "./vue": "./src/vue/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "bun test",
+    "build": "bunx tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "realtime": "workspace:*",
+    "vue": "3.6.0-rc.21"
+  },
+  "devDependencies": {
+    "@standard-schema/spec": "^1.1.0",
+    "@types/bun": "^1.4.2",
+    "@types/node": "^26.6.4",
+    "@total-typescript/tsconfig": "^1.0.4",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "ignorePatterns": ["packages/api/src/gen/**", "packages/shared/src/gen/**"],
+  "rules": {
+    "no-restricted-imports": [
+      "error",
+      {
+        "patterns": [
+          {
+            "group": [
+              "**/packages/shared/src/db/schema",
+              "**/packages/shared/src/db/schema/index",
+              "**/packages/shared/src/db/schema/index.ts"
+            ],
+            "message": "packages/shared/src/db/schema/index.ts is drizzle-kit-only; import leaf schema files or @justbun/shared/server."
+          }
+        ]
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": ["packages/shared/**/*"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": [
+                  "@justbun/*",
+                  "@cashflow/*",
+                  "realtime",
+                  "realtime/*",
+                  "**/packages/api/**",
+                  "**/packages/sdk/**",
+                  "**/packages/realtime/**",
+                  "**/apps/**",
+                  "**/examples/**"
+                ],
+                "message": "packages/shared must be self-contained and cannot import from any other workspace package or app."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["drizzle.config.ts", "drzl.config.ts"],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ]
+}

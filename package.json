@@ -1,0 +1,29 @@
+{
+  "name": "justbun-casino",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:server": "bun run --cwd apps/server dev",
+    "dev:client": "bun run --cwd apps/client dev",
+    "start:server": "bun run --cwd apps/server start",
+    "build": "bun run lint && bun run --cwd packages/realtime build && bun run --cwd packages/sdk build",
+    "watch": "bun run --cwd packages/realtime watch",
+    "bump": "bun run --cwd packages/realtime bump",
+    "bump:test": "bun run --cwd packages/realtime bump:test",
+    "release": "bun run --cwd packages/realtime release",
+    "typecheck": "bun run lint && bunx tsc --noEmit -p packages/realtime/tsconfig.json && bunx tsc --noEmit -p packages/sdk/tsconfig.json && bun run --cwd packages/shared typecheck && bun run --cwd packages/api typecheck",
+    "test": "bun test",
+    "drzl:generate": "bunx drzl generate && bun packages/shared/scripts/generate-dto.ts",
+    "drzl:check": "bunx drzl generate --check && bun packages/shared/scripts/generate-dto.ts --check",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "bun packages/api/src/migrate.ts",
+        "lint": "oxlint"
+  },
+  "devDependencies": {
+    "@drzl/cli": "^4.42.0",
+    "drizzle-kit": "0.31.11",
+    "oxlint": "^1.100.0",
+    "typescript": "5.9.2"
+  }
+}

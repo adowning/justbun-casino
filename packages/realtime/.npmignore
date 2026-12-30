@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Testing artifacts
+coverage/
+.nyc_output/
+
+# Build artifacts
+build/
+
+examples/
+
+.parcel-cache/
+
+.vscode/
+bun.lockb
+pnpm-lock.yaml
+
+# Misc
+.env
+.DS_Store

@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "init": {
+      "commit": "80b0da77af6efaed18e8741d9905cac5b95ead08",
+      "computedHash": "ced83abe22f6686cc6beeddf992ef7f226d6094b3a22bfbc9f26e09bbbd0fe9b",
+      "skillPath": "skills/init/SKILL.md",
+      "source": "mcollina/skills",
+      "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "af458a9b16b38f5777f6961c27cd628910380dfa",
+      "computedHash": "4bbcb6719a8f0f6f7fb46752e1c360791d7758a837708e300a06fc7d6907938c",
+      "skillPath": "harness/pstack/claude-code/skills/unslop/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
