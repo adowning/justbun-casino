@@ -4,7 +4,7 @@ import { createSdk, useHttp, useSse, useWebSocket } from '@cashflow/sdk/vue';
 import { sdkContract } from './sdk-contract';
 
 const sdk = createSdk(sdkContract, {
-  baseUrl: 'http://localhost:5173',
+  baseUrl: window.location.origin,
   username: 'alice',
   password: 'secret',
 });

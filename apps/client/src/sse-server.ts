@@ -154,7 +154,7 @@ export function startWsServer(): { wss: WebSocketServer; httpServer: import('nod
     console.error('[ws] chat server error:', error);
   });
   const onListening = () => {
-    console.log(`[ws] chat server listening on ws://localhost:${WS_PORT}/api/ws`);
+    process.stdout.write(`[ws] chat server listening on ws://localhost:${WS_PORT}/api/ws\n`);
   };
   httpServer.listen(WS_PORT, onListening);
   const entry: WsGlobal = {
