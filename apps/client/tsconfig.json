@@ -1,14 +1,25 @@
 {
-  "extends": "../../tsconfig.json",
   "compilerOptions": {
-    "target": "ESNext",
+    "target": "ES2022",
     "module": "ESNext",
-    "moduleResolution": "bundler",
-    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
     "strict": true,
-    "skipLibCheck": true,
     "noEmit": true,
-    "types": ["vite/client"]
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "types": ["vite/client"],
+    "paths": {
+      "realtime": ["../../packages/realtime/src/index.ts"],
+      "realtime/client": ["../../packages/realtime/src/client/index.ts"],
+      "realtime/server": ["../../packages/realtime/src/server/index.ts"],
+      "realtime/websocket": ["../../packages/realtime/src/websocket/index.ts"],
+      "@cashflow/sdk": ["../../packages/sdk/src/index.ts"],
+      "@cashflow/sdk/server": ["../../packages/sdk/src/server/index.ts"],
+      "@cashflow/sdk/vue": ["../../packages/sdk/src/vue/index.ts"]
+    }
   },
-  "include": ["src/**/*.ts", "src/**/*.vue", "src/env.d.ts", "vite.config.ts"]
+  "include": ["src/**/*.ts", "src/**/*.vue", "vite.config.ts"]
 }
